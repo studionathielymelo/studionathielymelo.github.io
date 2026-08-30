@@ -1,0 +1,523 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+} 
+ 
+body { 
+    font-family: Arial, sans-serif; 
+    background: #F7F3EC; 
+    color: #333; 
+    line-height: 1.6; 
+} 
+ 
+/* ========================= 
+   CABEÇALHO 
+========================= */ 
+ 
+header { 
+    position: relative; 
+    overflow: hidden; 
+    background: #C8A96B; 
+    color: white; 
+    text-align: center; 
+    padding: 35px 20px; 
+    border-bottom: 3px solid #E8D5A8; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); 
+} 
+ 
+header h1 { 
+    font-family: 'Lobster', cursive; 
+    font-size: 64px; 
+    font-weight: normal; 
+    margin: 0; 
+    letter-spacing: 1px; 
+    color: #FFFFFF; 
+} 
+ 
+header p { 
+    font-size: 22px; 
+    font-weight: 500; 
+    letter-spacing: 4px; 
+    color: #6D5A46; 
+    margin-top: 8px; 
+} 
+ 
+/* ESTRELAS */ 
+ 
+header::before { 
+    content: "✦ ✧ ✦ ✧ ✦"; 
+    position: absolute; 
+    left: 25px; 
+    top: 20px; 
+    font-size: 22px; 
+    letter-spacing: 8px; 
+    color: #F5E7C5; 
+} 
+ 
+header::after { 
+    content: "✧ ✦ ✧ ✦ ✧"; 
+    position: absolute; 
+    right: 20px; 
+    bottom: 20px; 
+    font-size: 18px; 
+    letter-spacing: 7px; 
+    color: #F5E7C5; 
+} 
+ 
+/* FOTO DE PERFIL */ 
+ 
+.foto-perfil { 
+    display: block; 
+    width: 130px; 
+    height: 130px; 
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 4px solid #F5E7C5; 
+    margin: 0 auto 15px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+} 
+ 
+/* ========================= 
+   CONTEÚDO 
+========================= */ 
+ 
+main { 
+    max-width: 1000px; 
+    margin: auto; 
+    padding: 20px; 
+} 
+ 
+section { 
+    background: white; 
+    margin: 25px 0; 
+    padding: 60px 25px; 
+    border-radius: 18px; 
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08); 
+    text-align: center; 
+} 
+ 
+section h2 { 
+    font-family: Georgia, serif; 
+    font-size: 32px; 
+    color: #A8874A; 
+    margin-bottom: 20px; 
+} 
+ 
+/* ========================= 
+   INÍCIO 
+========================= */ 
+ 
+.inicio { 
+    background-color: #F5EEE7; 
+    padding: 80px 25px; 
+} 
+ 
+.inicio h2 { 
+    font-size: 36px; 
+} 
+ 
+.inicio p { 
+    max-width: 600px; 
+    margin: 0 auto 30px; 
+} 
+ 
+.frase-destaque { 
+    font-family: Georgia, serif; 
+    font-size: 21px; 
+    font-style: italic; 
+    color: #A8874A; 
+    margin: 10px auto 20px !important; 
+} 
+ 
+/* ========================= 
+   BOTÕES 
+========================= */ 
+ 
+.botao { 
+    display: inline-flex; 
+    align-items: center; 
+    justify-content: center; 
+    margin-top: 15px; 
+    padding: 12px 22px; 
+    background: #25D366; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 30px; 
+    font-weight: bold; 
+    font-size: 16px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+    transition: 0.3s; 
+} 
+ 
+.botao:hover { 
+    transform: scale(1.05); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.20); 
+} 
+ 
+/* ========================= 
+   SOBRE 
+========================= */ 
+ 
+.sobre { 
+    background-color: white; 
+    text-align: center; 
+} 
+ 
+.sobre h2 { 
+    margin-bottom: 25px; 
+} 
+ 
+.sobre p { 
+    margin-top: 18px; 
+    color: #6D5A46; 
+} 
+ 
+.sobre .informacao { 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 10px; 
+    margin: 15px auto; 
+    padding: 15px; 
+    max-width: 600px; 
+    background: #F7F3EC; 
+    border-radius: 12px; 
+} 
+ 
+.sobre .informacao span { 
+    font-size: 22px; 
+} 
+ 
+.sobre .informacao a { 
+    color: #A8874A; 
+    text-decoration: none; 
+    font-weight: 500; 
+} 
+ 
+.sobre .informacao a:hover { 
+    text-decoration: underline; 
+} 
+ 
+/* ========================= 
+   SERVIÇOS / PREÇOS 
+========================= */ 
+ 
+.servicos { 
+    background-color: #FFFFFF; 
+    text-align: center; 
+} 
+ 
+.tabelas-precos { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 30px; 
+} 
+ 
+.tabelas-precos > .servicos { 
+    flex: 1; 
+    min-width: 300px; 
+    margin: 0; 
+    padding: 0; 
+    box-shadow: none; 
+} 
+ 
+.servico { 
+    background-color: #F1E8D8; 
+    padding: 25px; 
+    margin: 15px auto; 
+    max-width: 600px; 
+    border-radius: 15px; 
+    border: 1px solid #EADBC2; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+} 
+ 
+.servico:hover { 
+    transform: translateY(-4px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+} 
+ 
+.servico h3 { 
+    color: #A8874A; 
+    font-size: 20px; 
+    margin-bottom: 8px; 
+} 
+ 
+.servico p { 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: #A8874A; 
+    margin: 0; 
+} 
+ 
+.observacao { 
+    margin-top: 20px; 
+    font-size: 14px; 
+    color: #777; 
+    font-style: italic; 
+} 
+ 
+/* ========================= 
+   MEUS TRABALHOS 
+========================= */ 
+ 
+.galeria { 
+    background-color: white; 
+    text-align: center; 
+} 
+ 
+.galeria h3 { 
+    font-family: Georgia, serif; 
+    font-size: 24px; 
+    color: #A8874A; 
+    margin-top: 45px; 
+    margin-bottom: 20px; 
+    letter-spacing: 1px; 
+} 
+ 
+/* NOTEBOOK - 4 FOTOS POR FILEIRA */ 
+ 
+.grupo-fotos { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 15px; 
+    width: 100%; 
+    max-width: 900px; 
+    margin: 0 auto 35px; 
+    justify-content: center; 
+    align-items: center; 
+} 
+ 
+.grupo-fotos img { 
+    width: 180px; 
+    height: 220px; 
+    object-fit: cover; 
+    border-radius: 20px; 
+    display: block; 
+    cursor: pointer; 
+    margin: 0; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12); 
+    transition: transform 0.3s ease; 
+} 
+ 
+.grupo-fotos img:hover { 
+    transform: scale(1.03); 
+} 
+ 
+/* ========================= 
+   ELOGIOS E FEEDBACKS 
+========================= */ 
+ 
+.feedbacks { 
+    background-color: white; 
+    text-align: center; 
+} 
+ 
+.feedbacks-list { 
+    display: grid; 
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 30px; 
+    max-width: 900px; 
+    margin: 30px auto; 
+    padding: 0 20px; 
+    align-items: center; 
+} 
+ 
+.feedbacks-list img { 
+    grid-column: span 2; 
+    width: 220px; 
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
+    margin: auto; 
+    border-radius: 25px; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12); 
+} 
+ 
+/* 2 últimos centralizados */ 
+ 
+.feedbacks-list img:nth-child(7) { 
+    grid-column: 2 / 4; 
+} 
+ 
+.feedbacks-list img:nth-child(8) { 
+    grid-column: 4 / 6; 
+} 
+ 
+/* ========================= 
+   RODAPÉ 
+========================= */ 
+ 
+footer { 
+    text-align: center; 
+    padding: 30px 20px; 
+    margin-top: 30px; 
+    background: #B08D57; 
+    color: white; 
+} 
+ 
+footer p { 
+    margin: 0; 
+    font-size: 15px; 
+    letter-spacing: 0.5px; 
+} 
+ 
+/* ========================= 
+   CELULAR 
+========================= */ 
+ 
+@media (max-width: 600px) { 
+ 
+    header { 
+        padding: 30px 15px 35px; 
+    } 
+ 
+    header::before { 
+        top: 0; 
+    } 
+ 
+    header::after { 
+        bottom: 15px; 
+    } 
+ 
+    header h1 { 
+        font-size: 38px; 
+        line-height: 1.2; 
+        letter-spacing: 0.5px; 
+    } 
+ 
+    header p { 
+        font-size: 17px; 
+        letter-spacing: 3px; 
+    } 
+ 
+    .foto-perfil { 
+        width: 115px; 
+        height: 115px; 
+    } 
+ 
+    main { 
+        padding: 12px; 
+    } 
+ 
+    section { 
+        padding: 45px 18px; 
+    } 
+ 
+    section h2 { 
+        font-size: 27px; 
+    } 
+ 
+    .inicio h2 { 
+        font-size: 28px; 
+    } 
+ 
+    .botao { 
+        margin: 8px 4px; 
+        padding: 12px 18px; 
+        font-size: 15px; 
+        min-width: 140px; 
+    } 
+ 
+    /* ========================= 
+       SERVIÇOS NO CELULAR 
+    ========================= */ 
+ 
+    .tabelas-precos { 
+        display: block; 
+    } 
+ 
+    .tabelas-precos > .servicos { 
+        min-width: 0; 
+        width: 100%; 
+    } 
+ 
+    /* ========================= 
+       MEUS TRABALHOS NO CELULAR 
+    ========================= */ 
+ 
+    .galeria { 
+        display: block; 
+        text-align: center; 
+    } 
+ 
+    .galeria h2, 
+    .galeria h3 { 
+        display: block; 
+        width: 100%; 
+    } 
+ 
+    .grupo-fotos { 
+        display: flex; 
+        flex-wrap: wrap; 
+        gap: 10px; 
+        width: 100%; 
+        margin: 0 auto 30px; 
+        justify-content: center; 
+        align-items: center; 
+    } 
+ 
+    .grupo-fotos img { 
+        width: 90px; 
+        height: 90px; 
+        object-fit: cover; 
+        border-radius: 20px; 
+        margin: 0; 
+    } 
+ 
+    /* ========================= 
+       FEEDBACKS NO CELULAR 
+    ========================= */ 
+ 
+    .feedbacks-list { 
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 20px 8px; 
+        padding: 0 5px; 
+    } 
+ 
+    .feedbacks-list img { 
+        grid-column: span 2; 
+        width: 100%; 
+        max-width: 160px; 
+        border-radius: 20px; 
+    } 
+ 
+    .feedbacks-list img:nth-child(7), 
+    .feedbacks-list img:nth-child(8) { 
+        grid-column: span 2; 
+    } 
+ 
+    /* ========================= 
+       RODAPÉ 
+    ========================= */ 
+ 
+    footer { 
+        padding: 25px 15px; 
+    } 
+ 
+    footer p { 
+        font-size: 14px; 
+    } 
+}
+@media (max-width: 600px) {
+
+    .feedbacks-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 0 5px;
+    }
+
+    .feedbacks-list img {
+        grid-column: auto;
+        width: 100%;
+        max-width: 160px;
+        border-radius: 20px;
+    }
+
+    .feedbacks-list img:nth-child(7),
+    .feedbacks-list img:nth-child(8) {
+        grid-column: auto;
+    }
+
+}
